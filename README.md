@@ -1,4 +1,4 @@
-# Ruben Dedman
+# Ruben D
 
 **Enterprise AI Solutions Architect · Hands-on engineer · Technical leader**
 
@@ -8,7 +8,9 @@ I turn operational friction into working software. I build AI-enabled applicatio
 
 ## Featured engineering work
 
-[**Launch the live Agentic Operations Lab →**](https://radmanded.github.io/agentic-ops-lab/) · [Source code](https://github.com/Radmanded/agentic-ops-lab) — renewal intelligence, cloud posture and network change review, with explicit role restrictions, approval gates, audit records and unit tests.
+The portfolio includes recorded synthetic-data demos of renewal intelligence, network change review and cloud security review, plus an interactive workflow planner.
+
+ [**Launch the live Agentic Operations Lab →**](https://radmanded.github.io/agentic-ops-lab/) · [Source code](https://github.com/Radmanded/agentic-ops-lab) — renewal intelligence, cloud posture and network change review, with explicit role restrictions, approval gates, audit records and unit tests.
 
 The following are independently authored demonstrations and public-safe reference designs inspired by my professional experience. The Operations Lab is a runnable deterministic simulator; other projects are marked by their current evidence and maturity. They do not include employer code, customer data or proprietary implementation details.
 
